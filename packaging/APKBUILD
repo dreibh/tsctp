@@ -1,6 +1,6 @@
 # Maintainer: Thomas Dreibholz <thomas.dreibholz@gmail.com>
 pkgname=tsctp
-pkgver=0.8.7
+pkgver=0.8.8
 pkgrel=1
 pkgdesc="SCTP test tool for functionality and interoperability tests"
 url="https://www.nntb.no/~dreibh/tsctp/"

@@ -1,3 +1,123 @@
+commit 031e24528689b64d697eea5f43f6dc83b07cdb3a
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Dec 11 15:52:15 2026 +0100
+
+    CMakeLists.txt fix.
+
+commit 4b11c9ef6bf0a56472ae998ac9a92620a43eaefd
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Dec 11 15:23:58 2026 +0100
+
+    Header updates.
+
+commit b34075b3077dc5837f6714788b542e7c8f1c2e48
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Dec 11 15:22:34 2026 +0100
+
+    Updated CI configuration
+
+commit 1a529b23d807f7786dfea0022e9f2bb66c0498c9
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Dec 11 15:22:33 2026 +0100
+
+    Updated CI scripts
+
+commit 428a2d2f316d8bf4124d669363d28ece07162e39
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Thu Dec 10 16:32:33 2026 +0100
+
+    Minor udpate.
+
+commit bb306bbacee8b34fd695c267b244ec122c85ec90
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Wed Dec 9 12:35:04 2026 +0100
+
+    Updated CI scripts
+
+commit 155a8eee6b918efc4e0c4fc5c50be8fcec4021f7
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Wed Dec 9 12:34:25 2026 +0100
+
+    Updated build scripts.
+
+commit d63e64f218992ee19a48bf634695c673b8a51ba1
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Wed Dec 9 12:14:54 2026 +0100
+
+    Updated CI configuration
+
+commit 5d870eab5aba510cf87ca10a592f012d1f9ca4c4
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Wed Dec 9 11:45:51 2026 +0100
+
+    Updated CI configuration
+
+commit 77f3ea5b71c8a23e8368b4cf1b4bcce525263c4a
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Wed Dec 9 11:45:50 2026 +0100
+
+    Updated CI scripts
+
+commit e58494e906e7ebb35fc5c75c884094115222465f
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Mon Oct 12 14:56:08 2026 +0200
+
+    Updated workflows.
+
+commit ac282dd7138ae60f460865bb3542c9d81ae799d4
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Wed Oct 7 11:23:48 2026 +0200
+
+    Improved documentation.
+
+commit cb4fbb3a93e74144bf87084634b1e8093cc87dc3
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Tue Oct 6 18:09:40 2026 +0200
+
+    Improved documentation.
+
+commit 3bc4c1ace74b408fdbd61ff0963ee6fed07e97cc
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Tue Oct 6 18:09:30 2026 +0200
+
+    Minor CMakeLists.txt update.
+
+commit cd07acae74d8c57716c2b1dd87224e3c2dfdf77f
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Tue Oct 6 18:03:27 2026 +0200
+
+    Updated build helper script.
+
+commit 80b84b6e64a00d0a896a34c90fd227c9156adb22
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Tue Oct 6 18:03:21 2026 +0200
+
+    Updated CI scripts
+
+commit 142027da6144da795f9093307faea24afe2408c6
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Tue Oct 6 18:02:00 2026 +0200
+
+    Documentation update.
+
+commit f82f9f99a1b3c738c92fb7b173231b54f8622c4d
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Jul 31 13:50:09 2026 +0200
+
+    Updated FreeBSD port.
+
+commit 6cf47d7608845318cf73f3e26b4a8c4bb6cdd286
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Jul 31 13:21:46 2026 +0200
+
+    Updated APKBUILD file.
+
+commit 375598f007155e5a6707697e2e0cfae20b01ff6f
+Author: Thomas Dreibholz <dreibh@simula.no>
+Date:   Fri Jul 31 12:49:46 2026 +0200
+
+    New release tsctp-0.8.7.
+
 commit f7ce433fd2cf767b7a47cb97654ab3e89218c93d
 Author: Thomas Dreibholz <dreibh@simula.no>
 Date:   Sat Jul 18 16:44:20 2026 +0200
