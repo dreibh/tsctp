@@ -208,7 +208,7 @@ brew trust dreibh/tap
 Then, install TSCTP:
 
 ```bash
-brew install tsctp
+brew install dreibh/tap/tsctp
 ```
 
 
