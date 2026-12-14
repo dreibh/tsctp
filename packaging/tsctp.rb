@@ -2,7 +2,7 @@ class Tsctp < Formula
   desc "SCTP test tool for functionality and interoperability tests"
   homepage "https://www.nntb.no/~dreibh/tsctp/"
   url "https://www.nntb.no/~dreibh/tsctp/download/tsctp-0.8.8.tar.xz"
-  sha256 "607fc96f15bc2bb547f91f70e420f00cd31b0cd226f2870778fc03a997e1ee0f"
+  sha256 "886e9bb4c19ac7a69a32cd262c421018f5a6ebd7b42aeb5802a24a2646bef924"
   license "BSD-3-Clause"
 
   depends_on "cmake" => :build
